@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 35,133 · **Forks**: 2,380 · **Open issues**: 2,427 · **Contributors**: 420
+- **Stars**: 35,150 · **Forks**: 2,383 · **Open issues**: 2,427 · **Contributors**: 420
 
 ## Totals (cumulative)
 
-- **Releases**: 258 · **Merged PRs**: 1183 · **Open PRs**: 82 · **Closed issues**: 2381 · **Open issues**: 46 · **Commits**: 2285
+- **Releases**: 258 · **Merged PRs**: 1182 · **Open PRs**: 82 · **Closed issues**: 2381 · **Open issues**: 46 · **Commits**: 2285
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 32 | 27 | 5 | 16 | 25 |
-| last60d | 2026-10-02 | 0 | 57 | 49 | 9 | 25 | 69 |
-| 90d | 2026-09-02 | 0 | 87 | 61 | 12 | 36 | 101 |
-| last180d | 2026-06-04 | 1 | 151 | 72 | 59 | 41 | 168 |
-| 360d | 2025-12-06 | 3 | 265 | 77 | 164 | 45 | 284 |
-| last720d | 2024-12-11 | 31 | 479 | 77 | 493 | 45 | 521 |
+| 30d | 2026-11-02 | 0 | 26 | 26 | 4 | 16 | 24 |
+| last60d | 2026-10-03 | 0 | 55 | 47 | 9 | 25 | 68 |
+| 90d | 2026-09-03 | 0 | 85 | 60 | 12 | 36 | 100 |
+| last180d | 2026-06-05 | 1 | 149 | 71 | 59 | 41 | 167 |
+| 360d | 2025-12-07 | 3 | 263 | 76 | 164 | 45 | 283 |
+| last720d | 2024-12-12 | 31 | 476 | 76 | 492 | 45 | 521 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for k9s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:32:34Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:29:00Z._
