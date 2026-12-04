@@ -14,11 +14,11 @@ x install k9s
 
 ## Code insight
 
-Total: **75,075** lines of code across **768** files in the top 5 languages.
+Total: **75,081** lines of code across **768** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 61,796 | 4,304 | 10,429 | 536 |
+| Go | 61,802 | 4,304 | 10,431 | 536 |
 | Yaml | 8,086 | 702 | 167 | 169 |
 | Json | 5,051 | 0 | 0 | 58 |
 | Bash | 80 | 18 | 12 | 4 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.51.0` (2026-06-06)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-03
 - **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 35,150 · **Forks**: 2,383 · **Open issues**: 2,427 · **Contributors**: 420
+- **Stars**: 35,171 · **Forks**: 2,387 · **Open issues**: 2,428 · **Contributors**: 421
 
 ## Totals (cumulative)
 
-- **Releases**: 258 · **Merged PRs**: 1182 · **Open PRs**: 82 · **Closed issues**: 2381 · **Open issues**: 46 · **Commits**: 2285
+- **Releases**: 258 · **Merged PRs**: 1183 · **Open PRs**: 84 · **Closed issues**: 2381 · **Open issues**: 47 · **Commits**: 2286
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 26 | 26 | 4 | 16 | 24 |
-| last60d | 2026-10-03 | 0 | 55 | 47 | 9 | 25 | 68 |
-| 90d | 2026-09-03 | 0 | 85 | 60 | 12 | 36 | 100 |
-| last180d | 2026-06-05 | 1 | 149 | 71 | 59 | 41 | 167 |
-| 360d | 2025-12-07 | 3 | 263 | 76 | 164 | 45 | 283 |
-| last720d | 2024-12-12 | 31 | 476 | 76 | 492 | 45 | 521 |
+| 30d | 2026-11-04 | 0 | 25 | 27 | 4 | 17 | 25 |
+| last60d | 2026-10-05 | 0 | 54 | 48 | 9 | 26 | 69 |
+| 90d | 2026-09-05 | 0 | 84 | 61 | 12 | 37 | 101 |
+| last180d | 2026-06-07 | 0 | 149 | 73 | 59 | 42 | 168 |
+| 360d | 2025-12-09 | 3 | 258 | 78 | 163 | 46 | 284 |
+| last720d | 2024-12-14 | 31 | 476 | 78 | 491 | 46 | 522 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for k9s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:29:00Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:27:20Z._
