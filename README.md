@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.60.0` (2026-12-06)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-08
 - **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 35,235 · **Forks**: 2,396 · **Open issues**: 2,429 · **Contributors**: 423
+- **Stars**: 35,255 · **Forks**: 2,401 · **Open issues**: 2,429 · **Contributors**: 423
 
 ## Totals (cumulative)
 
-- **Releases**: 259 · **Merged PRs**: 1188 · **Open PRs**: 89 · **Closed issues**: 2381 · **Open issues**: 48 · **Commits**: 2291
+- **Releases**: 259 · **Merged PRs**: 1189 · **Open PRs**: 92 · **Closed issues**: 2383 · **Open issues**: 46 · **Commits**: 2292
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 1 | 27 | 32 | 2 | 17 | 24 |
-| last60d | 2026-10-08 | 1 | 58 | 52 | 8 | 27 | 62 |
-| 90d | 2026-09-08 | 1 | 86 | 67 | 11 | 38 | 98 |
-| last180d | 2026-06-10 | 1 | 151 | 78 | 57 | 43 | 168 |
-| 360d | 2025-12-12 | 4 | 262 | 83 | 160 | 47 | 277 |
-| last720d | 2024-12-17 | 32 | 480 | 83 | 490 | 47 | 526 |
+| 30d | 2026-11-08 | 1 | 26 | 35 | 4 | 15 | 25 |
+| last60d | 2026-10-09 | 1 | 59 | 55 | 10 | 24 | 63 |
+| 90d | 2026-09-09 | 1 | 86 | 70 | 12 | 36 | 99 |
+| last180d | 2026-06-11 | 1 | 151 | 81 | 59 | 41 | 169 |
+| 360d | 2025-12-13 | 4 | 263 | 86 | 162 | 45 | 278 |
+| last720d | 2024-12-18 | 32 | 481 | 86 | 491 | 45 | 527 |
 
 ## Release assets
 
@@ -108,20 +108,6 @@ Lowest-scoring checks:
 | [k9s_Windows_arm64.zip](https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_arm64.zip) | 38.3 MiB | `native/win/arm64` |
 | [k9s_Windows_arm64.zip.sbom.json](https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_arm64.zip.sbom.json) | 587.6 KiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **145** distros on [repology.org](https://repology.org/project/k9s). **5** are ✅ on the latest upstream release, **74** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.51.0` | ⚠️ outdated |
-| Homebrew | `0.60.0` | ✅ latest |
-| Fedora rawhide | `0.51.0` | ⚠️ outdated |
-| Nix unstable | `0.51.0` | ⚠️ outdated |
-| Void | `0.51.0` | ⚠️ outdated |
-| Alpine edge | `0.51.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.51.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for k9s lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `k9s` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -131,4 +117,4 @@ Install metadata for k9s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:41:37Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:31:10Z._
