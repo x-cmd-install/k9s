@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.60.0` (2026-12-06)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-12
 - **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 35,298 · **Forks**: 2,410 · **Open issues**: 2,433 · **Contributors**: 424
+- **Stars**: 35,279 · **Forks**: 2,411 · **Open issues**: 2,433 · **Contributors**: 424
 
 ## Totals (cumulative)
 
-- **Releases**: 259 · **Merged PRs**: 1190 · **Open PRs**: 96 · **Closed issues**: 2383 · **Open issues**: 50 · **Commits**: 2293
+- **Releases**: 259 · **Merged PRs**: 1191 · **Open PRs**: 95 · **Closed issues**: 2383 · **Open issues**: 50 · **Commits**: 2294
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 25 | 38 | 3 | 17 | 26 |
-| last60d | 2026-10-12 | 1 | 55 | 59 | 10 | 28 | 64 |
-| 90d | 2026-09-12 | 1 | 84 | 75 | 12 | 40 | 100 |
-| last180d | 2026-06-14 | 1 | 151 | 86 | 56 | 45 | 170 |
-| 360d | 2025-12-16 | 4 | 261 | 90 | 158 | 48 | 279 |
-| last720d | 2024-12-21 | 32 | 481 | 90 | 490 | 49 | 528 |
+| 30d | 2026-11-12 | 1 | 26 | 37 | 3 | 16 | 27 |
+| last60d | 2026-10-13 | 1 | 56 | 57 | 9 | 27 | 65 |
+| 90d | 2026-09-13 | 1 | 85 | 74 | 12 | 40 | 101 |
+| last180d | 2026-06-15 | 1 | 152 | 85 | 56 | 45 | 171 |
+| 360d | 2025-12-17 | 4 | 261 | 89 | 156 | 48 | 280 |
+| last720d | 2024-12-22 | 32 | 482 | 89 | 490 | 49 | 529 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for k9s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T17:03:34Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:55:45Z._
