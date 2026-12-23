@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 3370,
       "digest": "sha256:b76fd01525667a48e9596b569dfbced6149ba447ebd6232589ca61f84d9241ec",
-      "download_count": 9222,
+      "download_count": 9919,
       "created_at": "2026-12-06T17:22:54Z",
       "updated_at": "2026-12-06T17:22:54Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/checksums.sha256"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 45062262,
       "digest": "sha256:2bce2cb1104d65a6d20ad96c336183b2d4f5f94664c751f5f95d946f650f4140",
-      "download_count": 2590,
+      "download_count": 2787,
       "created_at": "2026-12-06T17:15:55Z",
       "updated_at": "2026-12-06T17:19:46Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Darwin_amd64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 591425,
       "digest": "sha256:37a734895464418963e95aa500e514d0eec526c4565c6e67cb181c27cfbb3341",
-      "download_count": 36,
+      "download_count": 38,
       "created_at": "2026-12-06T17:22:52Z",
       "updated_at": "2026-12-06T17:22:54Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Darwin_amd64.tar.gz.sbom.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 41853183,
       "digest": "sha256:5a4c07e8c3192791ff0a84b1a61741ae3991830bf01b5d4753d0427af147a3ed",
-      "download_count": 15374,
+      "download_count": 15989,
       "created_at": "2026-12-06T17:15:56Z",
       "updated_at": "2026-12-06T17:19:01Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Darwin_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 44082184,
       "digest": "sha256:4fd3bc4e61d9a3404a00f22a5c6d0224ca4c522d01b2fb2a56c4eb89fa34cd3f",
-      "download_count": 68,
+      "download_count": 77,
       "created_at": "2026-12-06T17:15:56Z",
       "updated_at": "2026-12-06T17:19:34Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Freebsd_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 591809,
       "digest": "sha256:2f0c3175d53ffe4c5f447e70899754465bd71e54ef65ff6d4d8add34d0f79840",
-      "download_count": 30,
+      "download_count": 33,
       "created_at": "2026-12-06T17:22:50Z",
       "updated_at": "2026-12-06T17:22:52Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Freebsd_amd64.tar.gz.sbom.json"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 39842830,
       "digest": "sha256:435aff446d92434879c6b7e6e9ac202cc223834e1df9dbe13cf370507e9ec8b9",
-      "download_count": 24,
+      "download_count": 27,
       "created_at": "2026-12-06T17:15:56Z",
       "updated_at": "2026-12-06T17:18:46Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Freebsd_arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 46197383,
       "digest": "sha256:b6f6e05a3ecdc8734c062c64c427b9290f40b3099f6f599f42bdcc284fd3b425",
-      "download_count": 188,
+      "download_count": 191,
       "created_at": "2026-12-06T17:21:33Z",
       "updated_at": "2026-12-06T17:24:06Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_linux_amd64.apk"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 44429836,
       "digest": "sha256:f597c9a94fbf76b299f468c407dfd9bb873942054197adac36f03fa9d791930a",
-      "download_count": 10582,
+      "download_count": 11158,
       "created_at": "2026-12-06T17:22:03Z",
       "updated_at": "2026-12-06T17:24:11Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_linux_amd64.deb"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 46177531,
       "digest": "sha256:5834af5ec32e3125267b8c8402409994a183b5f04d894b8eb2346186fc09fe73",
-      "download_count": 3806,
+      "download_count": 4044,
       "created_at": "2026-12-06T17:19:02Z",
       "updated_at": "2026-12-06T17:22:13Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_linux_amd64.rpm"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 44268568,
       "digest": "sha256:5a85507b091a02d5891c90c2265d94f3ceb87b37bd9104f463fb919e7d71c53d",
-      "download_count": 63252,
+      "download_count": 68140,
       "created_at": "2026-12-06T17:15:56Z",
       "updated_at": "2026-12-06T17:19:36Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_amd64.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 589410,
       "digest": "sha256:2aeb3af85c3b29a07e7374f340f7a764be3dde5caeb5c99085a6780f7d484f64",
-      "download_count": 101,
+      "download_count": 109,
       "created_at": "2026-12-06T17:22:51Z",
       "updated_at": "2026-12-06T17:22:53Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_amd64.tar.gz.sbom.json"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 41763420,
       "digest": "sha256:5eee6e263e4224765ba128ed3a16664ed5d1fd64987f5a2926016a21d7a75958",
-      "download_count": 62,
+      "download_count": 63,
       "created_at": "2026-12-06T17:21:39Z",
       "updated_at": "2026-12-06T17:24:01Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_linux_arm.deb"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 40155184,
       "digest": "sha256:929e4a4fcec29fa3ca5ea226dccbce3db249779cf72293a40444c44c8e965e31",
-      "download_count": 448,
+      "download_count": 473,
       "created_at": "2026-12-06T17:21:35Z",
       "updated_at": "2026-12-06T17:23:53Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_linux_arm64.deb"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 41522642,
       "digest": "sha256:19db148dfa154c86bbb87847a72f65a7906f0fd7301c088833fdb33da71e8c81",
-      "download_count": 133,
+      "download_count": 135,
       "created_at": "2026-12-06T17:18:47Z",
       "updated_at": "2026-12-06T17:21:32Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_linux_arm64.rpm"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 40023931,
       "digest": "sha256:02f77292730706f30448a7ed30024558505b889a8d04d0a33fbb89ee9a1d3acc",
-      "download_count": 12579,
+      "download_count": 13751,
       "created_at": "2026-12-06T17:15:55Z",
       "updated_at": "2026-12-06T17:18:46Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_arm64.tar.gz"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 589412,
       "digest": "sha256:9c5c776b48269e4cea124c58491b83748eb50a909b2c58f6eb8690b70d055357",
-      "download_count": 20,
+      "download_count": 22,
       "created_at": "2026-12-06T17:22:47Z",
       "updated_at": "2026-12-06T17:22:49Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_arm64.tar.gz.sbom.json"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 41655143,
       "digest": "sha256:2e8b6c115912a4a6846a55bc0f544529a47ee3faf134339732cb1133446e19b8",
-      "download_count": 90,
+      "download_count": 93,
       "created_at": "2026-12-06T17:15:56Z",
       "updated_at": "2026-12-06T17:18:57Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_armv7.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 42901588,
       "digest": "sha256:5d2e38c2845d80fd70f071db580130621997a91438dd3d66a4e47f13591fe4d2",
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2026-12-06T17:22:14Z",
       "updated_at": "2026-12-06T17:24:12Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_linux_s390x.deb"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 42656108,
       "digest": "sha256:228534f2a1275b40d56209c7fbfe55e49a29747136bff34cd40da845e628bd90",
-      "download_count": 41,
+      "download_count": 43,
       "created_at": "2026-12-06T17:18:47Z",
       "updated_at": "2026-12-06T17:21:36Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Linux_s390x.tar.gz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 45171931,
       "digest": "sha256:054cf1ccfb98971d7518ebe35006b1f61cf3e08cab16a7f82ee69d2cff01e226",
-      "download_count": 10261,
+      "download_count": 10740,
       "created_at": "2026-12-06T17:15:56Z",
       "updated_at": "2026-12-06T17:19:46Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_amd64.zip"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 601650,
       "digest": "sha256:cbb1547b05a98ef86cdfe165b63229cf0f0d28feaaea4b1554411cfaaaeff9b4",
-      "download_count": 47,
+      "download_count": 48,
       "created_at": "2026-12-06T17:22:49Z",
       "updated_at": "2026-12-06T17:22:51Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_amd64.zip.sbom.json"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 40152876,
       "digest": "sha256:da9f2eb499226185d6b65680dcf6cb87b01d777510ac34e555e45727b6a2897f",
-      "download_count": 424,
+      "download_count": 460,
       "created_at": "2026-12-06T17:15:56Z",
       "updated_at": "2026-12-06T17:18:47Z",
       "browser_download_url": "https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_arm64.zip"
