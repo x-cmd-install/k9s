@@ -14,11 +14,11 @@ x install k9s
 
 ## Code insight
 
-Total: **75,123** lines of code across **768** files in the top 5 languages.
+Total: **75,145** lines of code across **768** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 61,847 | 4,309 | 10,442 | 536 |
+| Go | 61,869 | 4,311 | 10,442 | 536 |
 | Yaml | 8,086 | 702 | 167 | 169 |
 | Json | 5,048 | 0 | 0 | 58 |
 | Bash | 80 | 18 | 12 | 4 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.60.0` (2026-12-06)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 35,315 · **Forks**: 2,428 · **Open issues**: 2,441 · **Contributors**: 427
+- **Stars**: 35,328 · **Forks**: 2,428 · **Open issues**: 2,441 · **Contributors**: 428
 
 ## Totals (cumulative)
 
-- **Releases**: 259 · **Merged PRs**: 1202 · **Open PRs**: 104 · **Closed issues**: 2385 · **Open issues**: 56 · **Commits**: 2303
+- **Releases**: 259 · **Merged PRs**: 1203 · **Open PRs**: 103 · **Closed issues**: 2386 · **Open issues**: 55 · **Commits**: 2304
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 25 | 36 | 3 | 16 | 25 |
-| last60d | 2026-10-24 | 1 | 55 | 58 | 8 | 30 | 56 |
-| 90d | 2026-09-24 | 1 | 85 | 81 | 12 | 41 | 92 |
-| last180d | 2026-06-26 | 1 | 152 | 95 | 45 | 51 | 170 |
-| 360d | 2025-12-28 | 4 | 265 | 98 | 152 | 54 | 283 |
-| last720d | 2025-01-02 | 32 | 489 | 98 | 488 | 55 | 538 |
+| 30d | 2026-11-24 | 1 | 26 | 33 | 3 | 15 | 26 |
+| last60d | 2026-10-25 | 1 | 55 | 56 | 9 | 29 | 57 |
+| 90d | 2026-09-25 | 1 | 82 | 79 | 13 | 39 | 93 |
+| last180d | 2026-06-27 | 1 | 153 | 94 | 46 | 50 | 171 |
+| 360d | 2025-12-29 | 4 | 266 | 97 | 153 | 53 | 284 |
+| last720d | 2025-01-03 | 32 | 490 | 97 | 488 | 54 | 539 |
 
 ## Release assets
 
@@ -108,6 +108,20 @@ Lowest-scoring checks:
 | [k9s_Windows_arm64.zip](https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_arm64.zip) | 38.3 MiB | `native/win/arm64` |
 | [k9s_Windows_arm64.zip.sbom.json](https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_arm64.zip.sbom.json) | 587.6 KiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **147** distros on [repology.org](https://repology.org/project/k9s). **18** are ✅ on the latest upstream release, **61** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.60.0` | ✅ latest |
+| Homebrew | `0.60.0` | ✅ latest |
+| Fedora rawhide | `0.51.0` | ⚠️ outdated |
+| Nix unstable | `0.60.0` | ✅ latest |
+| Void | `0.60.0` | ✅ latest |
+| Alpine edge | `0.60.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.60.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for k9s lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `k9s` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -117,4 +131,4 @@ Install metadata for k9s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:08:50Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:59:28Z._
