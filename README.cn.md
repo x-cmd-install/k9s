@@ -43,27 +43,27 @@ x install k9s
 ## 发布
 
 - **最新版本**: `v0.60.0` (2026-12-06)
-- **最近提交**: 2026-12-23
+- **最近提交**: 2026-12-24
 - **Release 含资产**: 38 个
 
 ## 流行度
 
-- **Star**: 35,328 · **Fork**: 2,428 · **开放 issue**: 2,441 · **贡献者**: 428
+- **Star**: 35,339 · **Fork**: 2,430 · **开放 issue**: 2,443 · **贡献者**: 428
 
 ## 累计统计
 
-- **发布数**: 259 · **已合并 PR**: 1203 · **开放 PR**: 103 · **已关闭 issue**: 2386 · **开放 issue**: 55 · **提交数**: 2304
+- **发布数**: 259 · **已合并 PR**: 1204 · **开放 PR**: 107 · **已关闭 issue**: 2386 · **开放 issue**: 57 · **提交数**: 2305
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 26 | 33 | 3 | 15 | 26 |
-| last60d | 2026-10-25 | 1 | 55 | 56 | 9 | 29 | 57 |
-| 90d | 2026-09-25 | 1 | 82 | 79 | 13 | 39 | 93 |
-| last180d | 2026-06-27 | 1 | 153 | 94 | 46 | 50 | 171 |
-| 360d | 2025-12-29 | 4 | 266 | 97 | 153 | 53 | 284 |
-| last720d | 2025-01-03 | 32 | 490 | 97 | 488 | 54 | 539 |
+| 30d | 2026-11-25 | 1 | 27 | 35 | 3 | 15 | 27 |
+| last60d | 2026-10-26 | 1 | 56 | 60 | 9 | 31 | 58 |
+| 90d | 2026-09-26 | 1 | 82 | 80 | 13 | 40 | 94 |
+| last180d | 2026-06-28 | 1 | 154 | 97 | 46 | 51 | 172 |
+| 360d | 2025-12-30 | 4 | 266 | 101 | 152 | 55 | 285 |
+| last720d | 2025-01-04 | 32 | 491 | 101 | 488 | 56 | 539 |
 
 ## Release 资产
 
@@ -108,20 +108,6 @@ x install k9s
 | [k9s_Windows_arm64.zip](https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_arm64.zip) | 38.3 MiB | `native/win/arm64` |
 | [k9s_Windows_arm64.zip.sbom.json](https://github.com/derailed/k9s/releases/download/v0.60.0/k9s_Windows_arm64.zip.sbom.json) | 587.6 KiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/k9s) 上共有 **147** 个发行版报告此项目。**18** 个 ✅ 已是最新上游版本，**61** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.60.0` | ✅ latest |
-| Homebrew | `0.60.0` | ✅ latest |
-| Fedora rawhide | `0.51.0` | ⚠️ outdated |
-| Nix unstable | `0.60.0` | ✅ latest |
-| Void | `0.60.0` | ✅ latest |
-| Alpine edge | `0.60.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.60.0` | ✅ latest |
-
 ## 改进这些数据
 
 k9s 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `k9s` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -131,4 +117,4 @@ k9s 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:59:28Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T07:09:23Z._
