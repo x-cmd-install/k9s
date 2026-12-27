@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.60.0` (2026-12-06)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-26
 - **Assets in release**: 38
 
 ## Popularity
 
-- **Stars**: 35,352 · **Forks**: 2,435 · **Open issues**: 2,444 · **Contributors**: 428
+- **Stars**: 35,363 · **Forks**: 2,439 · **Open issues**: 2,447 · **Contributors**: 428
 
 ## Totals (cumulative)
 
-- **Releases**: 259 · **Merged PRs**: 1204 · **Open PRs**: 112 · **Closed issues**: 2387 · **Open issues**: 57 · **Commits**: 2305
+- **Releases**: 259 · **Merged PRs**: 1205 · **Open PRs**: 115 · **Closed issues**: 2387 · **Open issues**: 60 · **Commits**: 2306
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 26 | 39 | 4 | 13 | 27 |
-| last60d | 2026-10-27 | 1 | 55 | 62 | 10 | 29 | 58 |
-| 90d | 2026-09-27 | 1 | 82 | 83 | 14 | 40 | 94 |
-| last180d | 2026-06-29 | 1 | 151 | 102 | 47 | 51 | 172 |
-| 360d | 2025-12-31 | 4 | 265 | 106 | 153 | 55 | 285 |
-| last720d | 2025-01-05 | 32 | 491 | 106 | 489 | 56 | 539 |
+| 30d | 2026-11-27 | 1 | 24 | 42 | 4 | 16 | 28 |
+| last60d | 2026-10-28 | 1 | 56 | 65 | 10 | 32 | 59 |
+| 90d | 2026-09-28 | 1 | 79 | 86 | 14 | 43 | 95 |
+| last180d | 2026-06-30 | 1 | 152 | 105 | 47 | 54 | 173 |
+| 360d | 2026-01-01 | 4 | 266 | 109 | 152 | 58 | 286 |
+| last720d | 2025-01-06 | 32 | 492 | 109 | 489 | 59 | 540 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for k9s lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:45:58Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:38:25Z._
