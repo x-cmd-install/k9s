@@ -1,43 +1,3 @@
-- repo: wakemeops
-  subrepo: devops
-  binname: k9s
-  visiblename: k9s
-  version: 0.50.6
-  origversion: 0.50.6-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: k9s
-  visiblename: k9s
-  version: 0.50.5
-  origversion: 0.50.5-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: k9s
-  visiblename: k9s
-  version: 0.50.4
-  origversion: 0.50.4-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: alpine_3_25
-  subrepo: community
-  srcname: k9s
-  binname: k9s-zsh-completion
-  visiblename: k9s-zsh-completion
-  version: 0.51.0
-  origversion: 0.51.0-r2
-  status: outdated
-  summary: Zsh completions for k9s
-  maintainers:
-    - galen@galenabell.com
-  licenses:
-    - Apache-2.0
 - repo: alpine_3_18
   subrepo: community
   srcname: k9s
@@ -140,6 +100,17 @@
   summary: Zsh completions for k9s
   maintainers:
     - galen@galenabell.com
+  licenses:
+    - Apache-2.0
+- repo: chimera
+  subrepo: user
+  srcname: k9s
+  binname: k9s-fishcomp
+  visiblename: k9s-fishcomp
+  version: 0.50.18
+  origversion: 0.50.18-r7
+  status: outdated
+  summary: Terminal UI to interact with Kubernetes clusters (fish completions)
   licenses:
     - Apache-2.0
 - repo: alpine_3_20
@@ -155,15 +126,6 @@
     - galen@galenabell.com
   licenses:
     - Apache-2.0
-- repo: wakemeops
-  subrepo: devops
-  binname: k9s
-  visiblename: k9s
-  version: 0.50.7
-  origversion: 0.50.7-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: alpine_3_20
   subrepo: community
   srcname: k9s
@@ -292,6 +254,17 @@
   summary: Fish completions for k9s
   maintainers:
     - galen@galenabell.com
+  licenses:
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: k9s
+  binname: k9s
+  visiblename: k9s
+  version: 0.60.0
+  origversion: 0.60.0-1
+  status: newest
+  summary: TUI for managing Kubernetes clusters and pods
   licenses:
     - Apache-2.0
 - repo: alpine_3_22
@@ -446,6 +419,19 @@
   origversion: 0.51.0-r2
   status: outdated
   summary: Fish completions for k9s
+  maintainers:
+    - galen@galenabell.com
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_25
+  subrepo: community
+  srcname: k9s
+  binname: k9s-zsh-completion
+  visiblename: k9s-zsh-completion
+  version: 0.51.0
+  origversion: 0.51.0-r2
+  status: outdated
+  summary: Zsh completions for k9s
   maintainers:
     - galen@galenabell.com
   licenses:
@@ -590,17 +576,6 @@
 - repo: chimera
   subrepo: user
   srcname: k9s
-  binname: k9s-fishcomp
-  visiblename: k9s-fishcomp
-  version: 0.50.18
-  origversion: 0.50.18-r7
-  status: outdated
-  summary: Terminal UI to interact with Kubernetes clusters (fish completions)
-  licenses:
-    - Apache-2.0
-- repo: chimera
-  subrepo: user
-  srcname: k9s
   binname: k9s-zshcomp
   visiblename: k9s-zshcomp
   version: 0.50.18
@@ -740,6 +715,17 @@
     - gogolok@gmail.com
   categories:
     - sysutils
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: k9s
+  binname: k9s
+  visiblename: k9s
+  version: 0.60.0
+  origversion: 0.60.0-1
+  status: newest
+  summary: TUI for managing Kubernetes clusters and pods
+  licenses:
+    - Apache-2.0
 - repo: gentoo
   srcname: sys-cluster/k9scli
   visiblename: sys-cluster/k9scli
@@ -762,6 +748,15 @@
     - Unlicense
   categories:
     - sys-cluster
+- repo: wakemeops
+  subrepo: devops
+  binname: k9s
+  visiblename: k9s
+  version: 0.32.6
+  origversion: 0.32.6-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: gentoo
   srcname: sys-cluster/k9scli
   visiblename: sys-cluster/k9scli
@@ -912,28 +907,6 @@
   version: 0.51.0
   origversion: 0.51.0-1
   status: outdated
-  summary: TUI for managing Kubernetes clusters and pods
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: k9s
-  binname: k9s
-  visiblename: k9s
-  version: 0.60.0
-  origversion: 0.60.0-1
-  status: newest
-  summary: TUI for managing Kubernetes clusters and pods
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: k9s
-  binname: k9s
-  visiblename: k9s
-  version: 0.60.0
-  origversion: 0.60.0-1
-  status: newest
   summary: TUI for managing Kubernetes clusters and pods
   licenses:
     - Apache-2.0
@@ -1116,6 +1089,15 @@
     - 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND CC0-1.0 AND ISC AND MIT AND MPL-2.0 AND Unlicense
   categories:
     - System/Base
+- repo: wakemeops
+  subrepo: devops
+  binname: k9s
+  visiblename: k9s
+  version: 0.32.3
+  origversion: 0.32.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: rosa_13
   subrepo: contrib/release
   srcname: k9s
@@ -1304,6 +1286,42 @@
   subrepo: devops
   binname: k9s
   visiblename: k9s
+  version: 0.50.7
+  origversion: 0.50.7-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: k9s
+  visiblename: k9s
+  version: 0.50.6
+  origversion: 0.50.6-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: k9s
+  visiblename: k9s
+  version: 0.50.5
+  origversion: 0.50.5-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: k9s
+  visiblename: k9s
+  version: 0.50.4
+  origversion: 0.50.4-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: k9s
+  visiblename: k9s
   version: 0.50.3
   origversion: 0.50.3-1~ops2deb
   status: legacy
@@ -1349,15 +1367,6 @@
   subrepo: devops
   binname: k9s
   visiblename: k9s
-  version: 0.32.6
-  origversion: 0.32.6-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: k9s
-  visiblename: k9s
   version: 0.32.5
   origversion: 0.32.5-1~ops2deb
   status: legacy
@@ -1369,15 +1378,6 @@
   visiblename: k9s
   version: 0.32.4
   origversion: 0.32.4-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: k9s
-  visiblename: k9s
-  version: 0.32.3
-  origversion: 0.32.3-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
